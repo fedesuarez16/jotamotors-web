@@ -15,7 +15,7 @@
 |---|---|---|
 | Competencia | 10 talleres relevados en directorios y 5 comparados según ChatGPT con datos de Google Maps ([01](01-competencia.md)) | Hecho |
 | Ficha de Google | Kit completo: nombre, categorías, descripción, servicios, fotos, respuestas a reseñas, preguntas frecuentes y publicaciones ([02](02-ficha-google.md)) | Listo para cargar (dueño) |
-| Web | 7 páginas de servicio, Nosotros, 14 preguntas frecuentes, zonas atendidas, mapa, blog y JSON-LD en todas ([03](03-web.md)) | Hecho, en el branch `feat/seo-geo` |
+| Web | 7 páginas de servicio, Nosotros, 14 preguntas frecuentes, zonas atendidas, mapa, blog y JSON-LD en todas ([03](03-web.md)) | Hecho y **en producción** (PR #1) |
 | GEO | Datos citables, `llms.txt`, crawlers de IA habilitados; **consulta directa a ChatGPT y Gemini** ([04](04-geo.md)) | Hecho. Perplexity pide cuenta |
 | Contenido y reseñas | 4 artículos, 11 directorios y mensaje de WhatsApp ([05](05-contenido-resenas.md)) | Artículos hechos; directorios y reseñas a cargo del dueño |
 | Medición | Auditoría de GA4, Vercel y Search Console; checklist de Ads, KPIs y plantilla ([06](06-medicion.md)) | Hecho. Ads sin acceso |
@@ -52,7 +52,7 @@ Cuando lleguen estas respuestas, se cargan en `src/lib/business.ts` y aparecen s
 
 ## 5. Pendientes técnicos (con tu aprobación)
 
-1. Commit, PR y deploy de `feat/seo-geo` (`next build` corre en Vercel).
+1. ~~Commit, PR y deploy~~: hecho el 2026-11-30 (PR #1 mergeado; producción verificada en jmotorsconcon.com).
 2. Activar Vercel Web Analytics y sacar `NEXT_PUBLIC_GA_ID` del entorno Preview.
 3. Verificar Search Console y enviar el sitemap.
 4. Marcar `contact_whatsapp` como evento clave en GA4.
