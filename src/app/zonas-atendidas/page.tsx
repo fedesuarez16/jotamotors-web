@@ -32,7 +32,7 @@ export default function ZonesPage() {
       </PageHero>
       <section className="jm-section"><div className="jm-container jm-content-grid">
         <article className="jm-prose">
-          {zones.map((z) => (<div key={z.name}><h2>Taller mecánico para {z.name}</h2><p>{z.text}</p></div>))}
+          {zones.map((z) => (<div key={z.name}><h2>Taller mecánico para {z.name}</h2><p>{z.text}</p>{z.name === "Viña del Mar" && <p><Link href="/servicio-automotriz-vina-del-mar">Servicio automotriz en Viña del Mar: detalle, precios y cómo llegar</Link></p>}</div>))}
           <h2>Cómo llegar</h2>
           <MapEmbed />
           <h2>Servicios disponibles</h2>

@@ -71,7 +71,7 @@ export default function HomePage() {
       <section className="jm-section jm-process"><div className="jm-container"><p className="jm-eyebrow">DEL PRIMER MENSAJE A TU VISITA</p><h2>Agendar no debería<br />ser otra complicación.</h2><div className="jm-steps grid gap-8 md:grid-cols-3">{[["01", "Cuéntanos qué pasa", "Envíanos la marca, el modelo, el año y el motivo de tu consulta por WhatsApp."], ["02", "Coordinamos contigo", "Elige una hora de lunes a viernes entre 9:00 y 17:00."], ["03", "Trae tu auto", `Con la hora confirmada, te esperamos en ${business.address.street}, Concón.`]].map(([n, title, copy]) => <div key={n}><span className="jm-step-number">{n}</span><h3>{title}</h3><p>{copy}</p></div>)}</div><WhatsAppCTA>Dar el primer paso por WhatsApp</WhatsAppCTA></div></section>
 
       <section className="jm-section" id="ubicacion"><div className="jm-container grid gap-10 lg:grid-cols-2 lg:gap-16">
-        <div><p className="jm-eyebrow">CÓMO LLEGAR</p><h2>En Concón, cerca de<br />Reñaca y Viña del Mar.</h2><p className="jm-body">Recibimos autos de {business.areasServed.join(", ")}. <Link href="/zonas-atendidas" className="jm-inline-link">Ver zonas atendidas</Link>.</p><MapEmbed /></div>
+        <div><p className="jm-eyebrow">CÓMO LLEGAR</p><h2>En Concón, cerca de<br />Reñaca y Viña del Mar.</h2><p className="jm-body">Recibimos autos de {business.areasServed.join(", ")}. <Link href="/zonas-atendidas" className="jm-inline-link">Ver zonas atendidas</Link> o el <Link href="/servicio-automotriz-vina-del-mar" className="jm-inline-link">servicio automotriz en Viña del Mar</Link>.</p><MapEmbed /></div>
         <BusinessFacts />
       </div></section>
 

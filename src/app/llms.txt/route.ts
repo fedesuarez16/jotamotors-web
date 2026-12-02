@@ -45,6 +45,7 @@ ${articles.map((a) => `- [${a.title}](${SITE_URL}/blog/${a.slug}): ${a.summary}`
 - [Inicio](${SITE_URL}/)
 - [Nosotros](${SITE_URL}/nosotros)
 - [Zonas atendidas](${SITE_URL}/zonas-atendidas)
+- [Servicio automotriz en Viña del Mar](${SITE_URL}/servicio-automotriz-vina-del-mar)
 - [Preguntas frecuentes](${SITE_URL}/preguntas-frecuentes)
 `;
   return new Response(body.replace(/\n{3,}/g, "\n\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });

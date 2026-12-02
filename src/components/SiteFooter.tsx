@@ -24,6 +24,7 @@ export function SiteFooter() {
               <a href={business.mapsUrl} target="_blank" rel="noopener noreferrer">{business.address.street}<br />{business.address.city}, {business.address.region}, Chile ↗</a>
               <p>{business.hours.label}<br />{business.hours.closedLabel}</p>
               <Link href="/zonas-atendidas">Zonas atendidas</Link>
+              <Link href="/servicio-automotriz-vina-del-mar">Servicio automotriz en Viña del Mar</Link>
               <Link href="/nosotros">Nosotros</Link>
             </div>
             <div>
