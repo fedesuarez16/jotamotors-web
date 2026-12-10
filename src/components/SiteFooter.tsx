@@ -34,6 +34,7 @@ export function SiteFooter() {
               <a href={`mailto:${business.email}`}>{business.email}</a>
               <Link href="/preguntas-frecuentes">Preguntas frecuentes</Link>
               <Link href="/blog">Blog</Link>
+              <Link href="/politica-de-privacidad">Política de privacidad</Link>
             </div>
           </div>
           <div className="jm-footer-bottom"><span>© {new Date().getFullYear()} {business.name} · Servicio automotriz en Concón</span><a href="#top">Volver arriba ↑</a></div>
